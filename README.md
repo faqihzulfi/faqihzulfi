@@ -14,7 +14,7 @@
 
 - 🎓 Final-year Electronics Engineering student
 - 🔌 Interested in electronics, embedded systems, and artificial intelligence
-- 🤖 Java Robot Contest, PENS: steering committee, referee, and volunteer
+- 🤖 Java Robot Contest, PENS: steering committee, staff, and volunteer
 - 📣 Former Secretary of Communication and Information, HIMA ELKA PENS
 
 ## Embedded & Electronics
